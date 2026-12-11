@@ -21,7 +21,7 @@ O ecossistema utiliza uma estratégia de **distribuição de carga**, reaproveit
 
 ### 1. Nó de Armazenamento e Gestão (Samsung - Host Principal)
 
-- **SO:** Debian 13 (Trixie/Testing) - Infraestrutura cabeada (IP `.90`).
+- **SO:** Debian 13 (Trixie/Testing) - Infraestrutura cabeada (IP `<IP interno>`).
     
 - **Stack:** Docker Engine + Docker Compose.
     
